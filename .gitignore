@@ -2,3 +2,8 @@
 __pycache__/
 .venv/
 node_modules/
+
+backend/clinics.db
+
+# Your editor's personal window/layout state (the other .idea files are shared project settings)
+.idea/workspace.xml

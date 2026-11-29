@@ -1,0 +1,66 @@
+{
+  "saved_at": "2026-11-21T06:55:36Z",
+  "clinics": [
+    {
+      "name": "Hamilton Medical Clinic",
+      "url": "https://hamiltonmedclinic.com",
+      "status": "closed",
+      "evidence_quote": "Dr. Adeniran is no longer accepting new patients",
+      "waitlist_url": null,
+      "raw_notes": "The clinic explicitly states that Dr. Adeniran is no longer accepting new patients. They indicate they serve the community of London and provide urgent care services. For appointment or doctor availability inquiries, they instruct patients to contact the clinic team via phone (905-595-9126) or in-person visit.",
+      "address": "204 Hamilton Road, London, ON N5Z 1R1",
+      "lat": 42.982077,
+      "lng": -81.228401,
+      "distance_km": null,
+      "last_checked": "2026-11-21T10:16:57Z"
+    },
+    {
+      "name": "Thames Valley Family Health Team (TVFHT)",
+      "url": "https://thamesvalleyfht.ca/become-a-patient/",
+      "status": "accepting",
+      "evidence_quote": "Thames Valley Family Health Team (TVFHT) is currently accepting new patients for our nurse practitioner clinics in London, Middlesex, Elgin, and Oxford.",
+      "waitlist_url": null,
+      "raw_notes": "Status: Accepting new patients for nurse practitioner clinics in London, Middlesex, Elgin, and Oxford. Requirements to join: Name, Ontario health care number, and contact information (phone number, email address, mailing address). Phone: 519-473-0530 ext. 2197. Hours to call/register: Monday to Friday, 8 a.m. to 4 p.m. Languages: Page available in English and French (EN/FR toggle). OHIP/UHIP/uninsured policy: Page mentions needing an 'Ontario health care number' but does not explicitly detail UHIP or uninsured patient policies. Registration method: Both phone and online form available (TVFHT Attachment Team Contact Request form on page). No waitlist URL found; the clinic is accepting new patients directly via phone or the on-page contact form.",
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "distance_km": null
+    },
+    {
+      "name": "London Family Health Team (LFHT)",
+      "url": "https://londonfht.ca/looking-for-a-primary-care-provider-apply-here-now/",
+      "status": "accepting",
+      "evidence_quote": "The London Family Health Team (LFHT) is pleased to share that some of our Physicians and Nurse Practitioners are currently accepting new patients as a result of recent funding to support access to primary care.",
+      "waitlist_url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=ZOPkg5K7rk-hJ9fR0fWj5Z9z63s7rP5Lg3pniUP43YhUN1gxNU9JODYzWllaNEgxVTQ0TE82R0JPVy4u",
+      "raw_notes": "Some Physicians and Nurse Practitioners are accepting new patients via recent funding. Submitting a patient request form does not guarantee placement. Connections are based on clinician availability and capacity. Clinic phone: 519-471-8506. Hours to call: Monday to Friday 8:30am-4:30pm (Allied Health Staff ONLY). Health Connect Ontario also available at 811 (TTY: 1-866-797-0007). There is an online Patient Intake Form available. Locations: 1261 Beaverbrook Ave – Unit 1, London, ON N6H 0G6; 770 South Wenige Drive – Unit 1, London, ON N5X 0H7; 1205 Oxford St W, London, ON N6H 1V9. No information on specific documents required (health card, ID), languages spoken, or OHIP/UHIP/uninsured patient policy is provided on this page.",
+      "address": "1261 Beaverbrook Ave – Unit 1, London, ON N6H 0G6",
+      "lat": 42.990662,
+      "lng": -81.292029,
+      "distance_km": null
+    },
+    {
+      "name": "iCare Medical Clinic London",
+      "url": "https://icaremedicallondon.ca/",
+      "status": "accepting",
+      "evidence_quote": "We are currently accepting new patients of all ages, including seniors, families, and newcomers.",
+      "waitlist_url": "https://app.avaros.ca/av/weblink/icaremedical",
+      "raw_notes": "Registration: Complete a registration process that takes under a minute, after which the clinic's team will contact the patient to schedule their first visit. Requirements (health card/ID) and insurance policies (OHIP/UHIP/uninsured) are not specified on the page. Languages spoken are not mentioned. Contact: (519) 204-7571, icaremedicallondon@gmail.com. Clinic hours: Monday 9:00 AM – 5:30 PM, Tuesday 9:00 AM – 7:30 PM, Wednesday 9:00 AM – 5:30 PM, Thursday 9:00 AM – 7:30 PM, Friday 9:00 AM – 4:00 PM (closed Saturday and Sunday). Pharmacy hours: Monday to Friday 9:00 AM – 6:00 PM, Saturday 9:00 AM – 1:00 PM (closed Sunday).",
+      "address": "155 Clarke Road Unit 5 London, ON N5W 5C9",
+      "lat": 43.02875,
+      "lng": -81.188187,
+      "distance_km": null
+    },
+    {
+      "name": "Wonderland South Medical Centre",
+      "url": "https://www.wonderlandsouthmedicalcentre.ca",
+      "status": "accepting",
+      "evidence_quote": "Please note we are limited to the number of patients we can register and there is no guarantee that all applications can be accepted.",
+      "waitlist_url": "https://www.wonderlandsouthmedicalcentre.ca/s/New-patient-application-1.pdf",
+      "raw_notes": "Documents/requirements needed: The fillable/printable PDF application asks for Health Card # and Version code (implies OHIP card information required). All fields must be answered; incomplete forms will not be reviewed. Patients need to fill out past medical history, current medications, recent family physician, and referral source. The clinic phone number is (519) 472-2060. Fax number is (519) 471-7299. Hours to call or register are NOT listed on the page or in the PDF. Languages spoken are NOT listed. OHIP: implied accepted (health card number requested) but not explicitly stated. UHIP acceptance is NOT mentioned. Uninsured patients: NOT mentioned. Submission method: printable PDF form to be faxed to (519) 471-7299; no online submission form provided. For large medical records (over 20 pages), patients are instructed to mail in print or USB.",
+      "address": "1051 Wonderland Road South, London, Ontario N6K 3X4",
+      "lat": 42.940238,
+      "lng": -81.281922,
+      "distance_km": null
+    }
+  ]
+}
